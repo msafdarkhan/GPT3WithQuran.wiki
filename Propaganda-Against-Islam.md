@@ -1,0 +1,1 @@
+[Reddit Question and some comments against Islam](https://www.reddit.com/r/CritiqueIslam/comments/ibyohk/possibility_of_qurans_replication_using_brand_new/)
